@@ -32,7 +32,10 @@ Champs masqués tant qu'ils sont vides :
 - [ ] Porteur du projet
 - [ ] Date de mise en ligne
 - [ ] URL de la plateforme
-- [ ] Vidéo de démonstration (URL d'un `.mp4` ou d'un lecteur embarquable) — sinon la mention « Vidéo à venir » s'affiche
+- [ ] Vidéo de démonstration (URL d'un `.mp4` ou d'un lecteur embarquable) — sinon la mention « Vidéo à venir » s'affiche. Une vidéo « parcours complet » (≈ 20 Mo, `.webm`) existe dans le dossier JNR : à compresser puis héberger si vous souhaitez la publier (non fait : seuls les visuels ont été demandés).
+- [ ] Visuels : composés à partir des **vraies captures** de l'application (dossier `JNR 2026 976/produit/screens app`, hors dépôt). Seuls les 5 WebP composés sont dans `src/assets/img/mpr-*.webp` ; ils montrent l'état actuel de l'app (mentions « À valider » incluses). Aucune capture mobile fournie : les fenêtres sont des vues ordinateur. À refaire si l'interface évolue.
+- [ ] Textes de l'étude de cas alignés sur l'application réelle (diagnostic de 24 questions, score /100, checklist, kit, fiches sourcées, 10 capsules vidéo, export PDF). À valider avec vous, notamment « dix capsules » (certains contenus sont encore « à valider » dans l'app).
+- [ ] Adresse publique de la plateforme (`mpr.url`) : le dossier cite `resilience-976.fr`, mais je n'ai pas pu confirmer qu'elle est en ligne (erreur de certificat à la connexion) — non publiée.
 - [ ] Chiffres clés / résultats (non fournis : section volontairement absente)
 - [ ] Motif ou catégorie du prix JNR 2026 et date de la remise
 - [ ] Texte « Perspectives » : repris de la maquette, à valider

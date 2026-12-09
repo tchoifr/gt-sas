@@ -1,4 +1,13 @@
 dist/
 node_modules/
+# Dossiers de travail / pièces du dossier JNR : ne jamais publier
+JNR*/
+resilience*/
+Resilience*/
+*.docx
+*.xlsx
+*.xlsm
+*.pptx
+*.webm
 .DS_Store
 Thumbs.db
