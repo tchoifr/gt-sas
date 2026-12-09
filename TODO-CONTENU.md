@@ -4,11 +4,13 @@ Le site est en `noindex` (invisible des moteurs de recherche) tant que `"indexab
 
 ## Informations légales (page « Informations légales ») — `site.config.json` › `legal`
 
+Renseignées le 9 décembre 2026 d'après l'annuaire des entreprises (data.gouv.fr, SIREN 918 599 218) :
+SIRET 918 599 218 00016, RCS Marseille, siège (55 chemin de Château Gombert, 13013 Marseille), président Mathieu Muller (= directeur de la publication), créée le 28/07/2022.
+
 Affichées « À compléter » tant qu'elles sont vides :
 
-- [ ] Capital social, RCS, SIRET, TVA intracommunautaire de **GT SAS**
-- [ ] Siège social
-- [ ] Directeur·rice de la publication
+- [ ] **Capital social** : absent des données ouvertes accessibles — à lire sur le Kbis, puis renseigner `legal.capital`
+- [ ] TVA intracommunautaire : le numéro calculé (FR21 918 599 218) est **invalide** sur VIES, donc non publié ; la ligne est masquée tant que `legal.tva` est vide. À renseigner si l'entreprise est assujettie.
 - [ ] Durée de conservation des données du formulaire
 - [ ] Conditions d'utilisation : clauses (liens externes, responsabilité, droit applicable) — dans `src/pages/informations-legales.html`
 - [ ] Hébergeur : actuellement GitHub Pages ; à changer si le site migre (OVH, etc.)
@@ -17,8 +19,9 @@ Affichées « À compléter » tant qu'elles sont vides :
 
 ## Coordonnées — `site.config.json` › `contact`
 
-- [ ] Email et téléphone : repris de l'ancien site NATAM (`contact@natam.fr`, `+33 7 49 59 13 37`) — à confirmer pour GT SAS
-- [ ] Adresse postale et horaires : non renseignés, donc masqués
+- [x] Email : `natam.business@gmail.com` (confirmé par le client le 9 décembre 2026)
+- [ ] Téléphone `+33 7 49 59 13 37` : repris de l'ancien site NATAM — à confirmer
+- [ ] Adresse postale en pied de page / page Contact et horaires : masqués. Le siège n'apparaît que dans les mentions légales (c'est une résidence : à n'afficher ailleurs que si vous le souhaitez, via `contact.address`)
 - [ ] Page LinkedIn : actuellement `linkedin.com/company/natam` — à remplacer par celle de GT SAS si elle existe
 - [ ] Délai de réponse : « 48 heures » (repris de l'ancien site) — à confirmer
 
@@ -36,7 +39,7 @@ Champs masqués tant qu'ils sont vides :
 
 ## Entreprise
 
-- [ ] Histoire : année de création, fondateur·rice, étapes clés (texte volontairement sobre)
+- [ ] Histoire : « Créée à Marseille en 2022 » (registre officiel) ; fondateur·rice et étapes clés non détaillés (texte volontairement sobre). Les références de 2021 (Euphoria Marseille, Eau Service de Bébé) sont antérieures à la SAS : la page Réalisations précise « certains sous la marque NATAM ».
 - [ ] Secteurs d'expérience cités (banque, télécoms, formation, santé, tourisme, services) : repris de l'ancien site, à confirmer
 - [ ] Photo d'équipe : remplacée par une illustration (aucune photo fournie)
 - [ ] **Équipe** (section « Une équipe pour répondre à vos besoins ») : 5 prénoms + rôles repris de l'ancien site NATAM (Yann, Chérifa : business developers ; François, Grégory, Mathieu : équipe technique). **À confirmer** : que ces personnes font bien partie de GT SAS, leurs rôles actuels, et qu'elles acceptent d'être citées. Pas de nom de famille, pas de photo : des initiales en pastille. Les photos de l'ancien dépôt sont de petites photos d'identité (200 px), trop faibles pour être réutilisées telles quelles — à remplacer par de vraies photos si souhaité (`.team-card` dans `src/pages/entreprise.html`).

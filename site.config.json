@@ -4,7 +4,7 @@
   "siteUrl": "https://tchoifr.github.io/gt-sas/",
   "indexable": false,
   "contact": {
-    "email": "contact@natam.fr",
+    "email": "natam.business@gmail.com",
     "phone": "+33 7 49 59 13 37",
     "phoneHref": "+33749591337",
     "address": "",
@@ -14,11 +14,11 @@
   },
   "legal": {
     "capital": "",
-    "rcs": "",
-    "siret": "",
+    "rcs": "Marseille 918 599 218",
+    "siret": "918 599 218 00016",
     "tva": "",
-    "siege": "",
-    "directeur": "",
+    "siege": "Résidence Val des Pins, Bât. G3 — 55 chemin de Château Gombert, 13013 Marseille",
+    "directeur": "Mathieu Muller, Président",
     "hebergeur": "GitHub, Inc. — 88 Colin P. Kelly Jr Street, San Francisco, CA 94107, États-Unis (GitHub Pages)",
     "conservation": "",
     "updated": "9 décembre 2026"

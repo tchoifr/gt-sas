@@ -30,8 +30,8 @@ description: Mentions légales, politique de confidentialité, gestion des cooki
             <div><dt>Éditeur du site</dt><dd>GT SAS, société par actions simplifiée au capital de {{legal.capital|todo}} €</dd></div>
             <div><dt>Siège social</dt><dd>{{legal.siege|todo}}</dd></div>
             <div><dt>Immatriculation</dt><dd>RCS {{legal.rcs|todo}} · SIRET {{legal.siret|todo}}</dd></div>
-            <div><dt>TVA intracommunautaire</dt><dd>{{legal.tva|todo}}</dd></div>
-            <div><dt>Directeur·rice de la publication</dt><dd>{{legal.directeur|todo}}</dd></div>
+            {{#if legal.tva}}<div><dt>TVA intracommunautaire</dt><dd>{{legal.tva}}</dd></div>{{/if}}
+            <div><dt>Directeur de la publication</dt><dd>{{legal.directeur|todo}}</dd></div>
             <div><dt>Contact</dt><dd><a href="mailto:{{c.email}}">{{c.email}}</a> · {{c.phone}}</dd></div>
             <div><dt>Hébergeur</dt><dd>{{legal.hebergeur|todo}}</dd></div>
             <div><dt>Propriété intellectuelle</dt><dd>Contenus, logos et visuels protégés. Toute reproduction est soumise à autorisation.</dd></div>
