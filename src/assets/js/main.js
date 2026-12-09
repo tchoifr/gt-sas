@@ -5,6 +5,33 @@
   var $ = function (s, c) { return (c || document).querySelector(s); };
   var $$ = function (s, c) { return Array.prototype.slice.call((c || document).querySelectorAll(s)); };
 
+  /* ---- Mode nuit : suit le système tant que le visiteur n'a pas choisi ---- */
+  var THEME_KEY = 'gt-theme';
+  var themeBtn = $('[data-theme-toggle]');
+  var themeMeta = $('meta[name="theme-color"]');
+  var darkQuery = window.matchMedia('(prefers-color-scheme: dark)');
+  function storedTheme() {
+    try { var t = localStorage.getItem(THEME_KEY); return t === 'dark' || t === 'light' ? t : null; } catch (e) { return null; }
+  }
+  function applyTheme(t) {
+    doc.setAttribute('data-theme', t);
+    if (themeMeta) themeMeta.setAttribute('content', t === 'dark' ? '#09141f' : '#ffffff');
+    if (themeBtn) themeBtn.setAttribute('aria-pressed', String(t === 'dark'));
+  }
+  applyTheme(doc.getAttribute('data-theme') === 'dark' ? 'dark' : 'light');
+  if (themeBtn) {
+    themeBtn.addEventListener('click', function () {
+      var next = doc.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      doc.classList.add('theme-anim');
+      applyTheme(next);
+      try { localStorage.setItem(THEME_KEY, next); } catch (e) { /* stockage indisponible : le choix vaut pour cette page */ }
+      window.setTimeout(function () { doc.classList.remove('theme-anim'); }, 400);
+    });
+  }
+  var onSystemChange = function (e) { if (!storedTheme()) applyTheme(e.matches ? 'dark' : 'light'); };
+  if (darkQuery.addEventListener) darkQuery.addEventListener('change', onSystemChange);
+  else if (darkQuery.addListener) darkQuery.addListener(onSystemChange);
+
   /* ---- En-tête : ombre au défilement ---- */
   var header = $('[data-header]');
   function onScroll() { if (header) header.classList.toggle('is-scrolled', window.scrollY > 8); }
@@ -26,7 +53,7 @@
       if (e.key === 'Escape' && doc.classList.contains('nav-open')) { setNav(false); toggle.focus(); }
     });
     $$('#primary-nav a').forEach(function (a) { a.addEventListener('click', function () { setNav(false); }); });
-    window.matchMedia('(min-width: 1101px)').addEventListener('change', function (m) { if (m.matches) setNav(false); });
+    window.matchMedia('(min-width: 1201px)').addEventListener('change', function (m) { if (m.matches) setNav(false); });
   }
 
   /* ---- Apparition au défilement ---- */

@@ -6,7 +6,9 @@
 <title>{{fullTitle}}</title>
 <meta name="description" content="{{description}}">
 <meta name="robots" content="{{robots}}">
-<meta name="theme-color" content="#0b1b2b">
+<meta name="theme-color" content="#ffffff">
+<meta name="color-scheme" content="light dark">
+<script>(function(){try{var t=localStorage.getItem('gt-theme');if(t!=='light'&&t!=='dark'){t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}document.documentElement.setAttribute('data-theme',t)}catch(e){document.documentElement.setAttribute('data-theme','light')}})();</script>
 {{#if canonical}}<link rel="canonical" href="{{canonical}}">{{/if}}
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_FR">

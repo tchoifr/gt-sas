@@ -39,12 +39,18 @@ Champs masqués tant qu'ils sont vides :
 - [ ] Histoire : année de création, fondateur·rice, étapes clés (texte volontairement sobre)
 - [ ] Secteurs d'expérience cités (banque, télécoms, formation, santé, tourisme, services) : repris de l'ancien site, à confirmer
 - [ ] Photo d'équipe : remplacée par une illustration (aucune photo fournie)
+- [ ] **Équipe** (section « Une équipe pour répondre à vos besoins ») : 5 prénoms + rôles repris de l'ancien site NATAM (Yann, Chérifa : business developers ; François, Grégory, Mathieu : équipe technique). **À confirmer** : que ces personnes font bien partie de GT SAS, leurs rôles actuels, et qu'elles acceptent d'être citées. Pas de nom de famille, pas de photo : des initiales en pastille. Les photos de l'ancien dépôt sont de petites photos d'identité (200 px), trop faibles pour être réutilisées telles quelles — à remplacer par de vraies photos si souhaité (`.team-card` dans `src/pages/entreprise.html`).
 
 ## Réalisations et actualités
 
-- [ ] Autres études de cas : les références historiques NATAM (Close Info, Eau Service de Bébé, Euphoria Marseille, Chanvria Store) ne sont **pas** publiées — à ajouter une fois l'accord des clients confirmé
+- [ ] **Références clients** (page Réalisations + bandeau de l'accueil) : Chanvria Store (2022), Euphoria Marseille (2021), Eau Service de Bébé (2021), Close Info (application mobile, site, back-office, blog), repris de l'ancien site NATAM à la demande de l'équipe. **À confirmer** : accord de chaque client pour être cité ; années (Close Info n'en a pas) ; périmètre exact de chaque mission. Aucun lien ni capture : les sites d'origine ne répondent plus (domaines introuvables). Aucun témoignage inventé.
 - [ ] Visuels « Outils métier » et « Territoires » : illustrations génériques (pas des réalisations clients)
 - [ ] Actualités : une seule publiée (la distinction JNR 2026) ; date à ajouter
+
+## Mode nuit
+
+Bouton lune/soleil dans l'en-tête. Par défaut le site suit le réglage du système (clair/sombre) ; le choix de l'internaute est mémorisé dans son navigateur (`localStorage`, clé `gt-theme`, aucune donnée envoyée). Mentionné dans « Informations légales › Gestion des cookies ». Contrastes WCAG AA vérifiés dans les deux thèmes.
+Les couleurs du thème sombre sont toutes dans le bloc `html[data-theme="dark"]` de `src/assets/css/style.css`.
 
 ## Formulaire de contact
 
