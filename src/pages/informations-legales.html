@@ -1,0 +1,60 @@
+---
+path: informations-legales/
+nav:
+title: Informations légales
+description: Mentions légales, politique de confidentialité, gestion des cookies et conditions d'utilisation du site GT SAS.
+---
+<section class="page-hero">
+  <div class="container">
+    <ol class="crumbs" aria-label="Fil d'Ariane"><li><a href="{{root}}">Accueil</a></li><li aria-current="page">Informations légales</li></ol>
+    <h1>Informations légales</h1>
+    <p class="lede" style="font-size:1.05rem">Dernière mise à jour : {{legal.updated}}</p>
+  </div>
+</section>
+
+<section class="section" style="padding-top:clamp(40px,6vw,72px)">
+  <div class="container">
+    <div class="legal-layout">
+      <nav class="toc" aria-label="Sommaire">
+        <h2>Sommaire</h2>
+        <a href="#mentions-legales">Mentions légales</a>
+        <a href="#politique-de-confidentialite">Politique de confidentialité</a>
+        <a href="#gestion-des-cookies">Gestion des cookies</a>
+        <a href="#conditions-d-utilisation">Conditions d'utilisation</a>
+      </nav>
+
+      <div>
+        <section class="legal-section" id="mentions-legales">
+          <h2>Mentions légales</h2>
+          <dl class="def-grid">
+            <div><dt>Éditeur du site</dt><dd>GT SAS, société par actions simplifiée au capital de {{legal.capital|todo}} €</dd></div>
+            <div><dt>Siège social</dt><dd>{{legal.siege|todo}}</dd></div>
+            <div><dt>Immatriculation</dt><dd>RCS {{legal.rcs|todo}} · SIRET {{legal.siret|todo}}</dd></div>
+            <div><dt>TVA intracommunautaire</dt><dd>{{legal.tva|todo}}</dd></div>
+            <div><dt>Directeur·rice de la publication</dt><dd>{{legal.directeur|todo}}</dd></div>
+            <div><dt>Contact</dt><dd><a href="mailto:{{c.email}}">{{c.email}}</a> · {{c.phone}}</dd></div>
+            <div><dt>Hébergeur</dt><dd>{{legal.hebergeur|todo}}</dd></div>
+            <div><dt>Propriété intellectuelle</dt><dd>Contenus, logos et visuels protégés. Toute reproduction est soumise à autorisation.</dd></div>
+          </dl>
+        </section>
+
+        <section class="legal-section" id="politique-de-confidentialite">
+          <h2>Politique de confidentialité</h2>
+          <p>Les données transmises via les formulaires (nom, organisation, email, téléphone, message) servent uniquement à traiter votre demande. Elles sont conservées {{legal.conservation|todo}} et ne sont jamais revendues.</p>
+          <p>Le formulaire de contact n'enregistre rien sur ce site : à l'envoi, votre messagerie s'ouvre avec votre message, qui nous parvient par email.</p>
+          <p>Conformément au RGPD, vous disposez d'un droit d'accès, de rectification, d'effacement, d'opposition et de portabilité, à exercer auprès de <a href="mailto:{{c.email}}">{{c.email}}</a>. Vous pouvez aussi saisir la CNIL.</p>
+        </section>
+
+        <section class="legal-section" id="gestion-des-cookies">
+          <h2>Gestion des cookies</h2>
+          <p>Ce site n'utilise aucun cookie de suivi ni de mesure d'audience et ne charge aucun service tiers : les polices sont hébergées sur le site. Si une mesure d'audience ou une vidéo tierce est ajoutée, cette page sera mise à jour et un bandeau de consentement sera mis en place.</p>
+        </section>
+
+        <section class="legal-section" id="conditions-d-utilisation">
+          <h2>Conditions d'utilisation</h2>
+          <p>L'accès au site est libre et gratuit. GT SAS s'efforce d'en assurer l'exactitude et la disponibilité, sans pouvoir garantir l'absence d'erreur ou d'interruption. <span class="todo">Clauses à compléter : liens externes, responsabilité, droit applicable</span></p>
+        </section>
+      </div>
+    </div>
+  </div>
+</section>

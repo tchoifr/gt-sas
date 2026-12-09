@@ -1,0 +1,130 @@
+---
+path: contact/
+nav: contact
+title: Contact
+description: Parlons de votre projet : une question, une demande de devis ou une proposition de partenariat ? Choisissez le formulaire adapté.
+---
+<section class="page-hero">
+  <div class="container">
+    <ol class="crumbs" aria-label="Fil d'Ariane"><li><a href="{{root}}">Accueil</a></li><li aria-current="page">Contact</li></ol>
+    <h1>Parlons de votre projet</h1>
+    <p class="lede">Une question, une demande de devis ou une proposition de partenariat ? Choisissez le formulaire adapté.</p>
+  </div>
+</section>
+
+<section class="section" style="padding-top:clamp(40px,6vw,72px)">
+  <div class="container">
+    <div class="contact-layout">
+      <div>
+        <div class="tabs" role="tablist" aria-label="Type de demande">
+          <button class="tab" type="button" role="tab" id="tab-contact" data-mode="contact" aria-selected="false" aria-controls="contact-panel" tabindex="-1">Contact</button>
+          <button class="tab" type="button" role="tab" id="tab-devis" data-mode="devis" aria-selected="true" aria-controls="contact-panel">Demande de devis</button>
+          <button class="tab" type="button" role="tab" id="tab-partenariat" data-mode="partenariat" aria-selected="false" aria-controls="contact-panel" tabindex="-1">Partenariat</button>
+        </div>
+
+        <div id="contact-panel" role="tabpanel" aria-labelledby="tab-devis">
+          <form id="contact-form" action="mailto:{{c.email}}" method="post" enctype="text/plain" data-email="{{c.email}}">
+            <div class="form-grid">
+              <div class="field" data-modes="contact devis partenariat">
+                <label for="f-name">Nom et prénom <span class="req" aria-hidden="true">*</span></label>
+                <input class="input" id="f-name" name="name" type="text" autocomplete="name" placeholder="Camille Martin" required data-req>
+              </div>
+              <div class="field" data-modes="contact devis partenariat">
+                <label for="f-org">Organisation</label>
+                <input class="input" id="f-org" name="org" type="text" autocomplete="organization" placeholder="Entreprise, collectivité…">
+              </div>
+              <div class="field" data-modes="contact devis partenariat">
+                <label for="f-email">Email <span class="req" aria-hidden="true">*</span></label>
+                <input class="input" id="f-email" name="email" type="email" autocomplete="email" placeholder="nom@exemple.fr" required data-req>
+              </div>
+              <div class="field" data-modes="contact devis partenariat">
+                <label for="f-phone">Téléphone</label>
+                <input class="input" id="f-phone" name="phone" type="tel" autocomplete="tel" placeholder="06 00 00 00 00">
+              </div>
+
+              <div class="field field--full" data-modes="contact">
+                <label for="f-subject">Objet</label>
+                <input class="input" id="f-subject" name="subject" type="text" placeholder="De quoi souhaitez-vous nous parler ?">
+              </div>
+
+              <div class="field" data-modes="devis">
+                <label for="f-type">Type de projet <span class="req" aria-hidden="true">*</span></label>
+                <select class="select" id="f-type" name="projectType" data-req>
+                  <option>Site institutionnel ou vitrine</option>
+                  <option>Plateforme web</option>
+                  <option>Application ou outil métier</option>
+                  <option>Application mobile</option>
+                  <option>Automatisation et digitalisation</option>
+                  <option>Conseil et accompagnement</option>
+                  <option>Autre</option>
+                </select>
+              </div>
+              <div class="field" data-modes="devis">
+                <label for="f-budget">Budget envisagé</label>
+                <select class="select" id="f-budget" name="budget">
+                  <option>À définir</option>
+                  <option>Moins de 5 000 €</option>
+                  <option>5 000 € à 15 000 €</option>
+                  <option>15 000 € à 40 000 €</option>
+                  <option>Plus de 40 000 €</option>
+                </select>
+              </div>
+              <div class="field" data-modes="devis">
+                <label for="f-deadline">Échéance souhaitée</label>
+                <input class="input" id="f-deadline" name="deadline" type="text" placeholder="Ex. septembre 2027">
+              </div>
+              <div class="field" data-modes="devis">
+                <label for="f-spec">Lien vers votre cahier des charges</label>
+                <input class="input" id="f-spec" name="specLink" type="url" placeholder="https://…">
+              </div>
+
+              <div class="field field--full" data-modes="partenariat">
+                <label for="f-partner">Type de partenariat</label>
+                <select class="select" id="f-partner" name="partnerType">
+                  <option>Organisme de prévention</option>
+                  <option>Collectivité ou structure territoriale</option>
+                  <option>Acteur du numérique</option>
+                  <option>Association</option>
+                  <option>Autre</option>
+                </select>
+              </div>
+
+              <div class="field field--full" data-modes="contact devis partenariat">
+                <label for="f-message"><span data-message-label>Décrivez votre projet</span> <span class="req" aria-hidden="true">*</span></label>
+                <textarea class="textarea" id="f-message" name="message" placeholder="Objectifs, public visé, fonctionnalités attendues…" required data-req></textarea>
+              </div>
+              <div class="field field--full" data-modes="contact devis partenariat">
+                <label class="consent" for="f-consent">
+                  <input id="f-consent" name="consent" type="checkbox" required data-req>
+                  <span>J'accepte que mes données soient utilisées pour traiter ma demande, conformément à la <a href="{{root}}informations-legales/#politique-de-confidentialite">politique de confidentialité</a>.</span>
+                </label>
+              </div>
+            </div>
+            <div style="margin-top:26px"><button class="btn btn-primary btn-lg" type="submit"><span data-submit-label>Envoyer ma demande de devis</span> {{icon:arrow-right}}</button></div>
+            <p class="form-foot">{{icon:shield-check}}<span>Aucune donnée n'est stockée sur ce site : votre message s'ouvre dans votre messagerie.</span></p>
+            <p class="form-foot" style="margin-top:6px;padding-left:28px"><span><span aria-hidden="true">*</span> champs obligatoires</span></p>
+            <div class="form-status" id="form-status" role="status" tabindex="-1" hidden>Votre messagerie s'ouvre avec votre message prêt à partir. Si rien ne se passe, écrivez-nous directement à <a href="mailto:{{c.email}}">{{c.email}}</a>.</div>
+          </form>
+          <noscript><p class="form-status">JavaScript est désactivé : écrivez-nous directement à <a href="mailto:{{c.email}}">{{c.email}}</a>.</p></noscript>
+        </div>
+      </div>
+
+      <aside>
+        <div class="aside-card aside-card--dark">
+          <h2>Coordonnées</h2>
+          <ul class="contact-list">
+            {{#if c.address}}<li>{{icon:map-pin}}<span>{{c.address}}</span></li>{{/if}}
+            <li>{{icon:phone}}<a href="tel:{{c.phoneHref}}">{{c.phone}}</a></li>
+            <li>{{icon:mail}}<a href="mailto:{{c.email}}">{{c.email}}</a></li>
+            {{#if c.hours}}<li>{{icon:clock}}<span>{{c.hours}}</span></li>{{/if}}
+          </ul>
+          {{#if c.linkedin}}<a class="btn btn-outline-light btn-sm" href="{{c.linkedin}}" target="_blank" rel="noopener noreferrer">Suivre GT SAS sur LinkedIn<span class="sr-only"> (nouvel onglet)</span></a>{{/if}}
+        </div>
+        <div class="aside-card aside-card--tint">
+          <h3>Délai de réponse</h3>
+          <p>Nous répondons à chaque demande sous {{c.response}}. Les devis sont gratuits et sans engagement.</p>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>

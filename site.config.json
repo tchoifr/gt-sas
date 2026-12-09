@@ -1,0 +1,32 @@
+{
+  "name": "GT SAS",
+  "tagline": "Solutions numériques",
+  "siteUrl": "https://tchoifr.github.io/gt-sas/",
+  "indexable": false,
+  "contact": {
+    "email": "contact@natam.fr",
+    "phone": "+33 7 49 59 13 37",
+    "phoneHref": "+33749591337",
+    "address": "",
+    "hours": "",
+    "linkedin": "https://www.linkedin.com/company/natam",
+    "response": "48 heures"
+  },
+  "legal": {
+    "capital": "",
+    "rcs": "",
+    "siret": "",
+    "tva": "",
+    "siege": "",
+    "directeur": "",
+    "hebergeur": "GitHub, Inc. — 88 Colin P. Kelly Jr Street, San Francisco, CA 94107, États-Unis (GitHub Pages)",
+    "conservation": "",
+    "updated": "9 décembre 2026"
+  },
+  "mpr": {
+    "url": "",
+    "porteur": "",
+    "miseEnLigne": "",
+    "video": ""
+  }
+}

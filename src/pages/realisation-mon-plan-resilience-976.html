@@ -1,0 +1,130 @@
+---
+path: realisations/mon-plan-resilience-976/
+nav: realisations
+title: Mon Plan Résilience 976 — Étude de cas
+description: Étude de cas : Mon Plan Résilience 976, plateforme web conçue par GT SAS pour aider chacun à préparer son plan face aux risques majeurs, distinguée à la Journée nationale de la résilience 2026.
+ogimage: mpr-vignette.webp
+---
+<section class="page-hero case-hero">
+  <div class="container">
+    <ol class="crumbs" aria-label="Fil d'Ariane"><li><a href="{{root}}">Accueil</a></li><li><a href="{{root}}realisations/">Réalisations</a></li><li aria-current="page">Mon Plan Résilience 976</li></ol>
+    <div class="tags"><span class="tag tag--ghost">Étude de cas</span><span class="tag tag--dark">{{icon:award}}Distinction JNR 2026</span></div>
+    <h1>Mon Plan Résilience 976</h1>
+    <p class="lede">Une plateforme numérique conçue par GT SAS pour aider chacun à préparer son plan face aux risques majeurs, récompensée dans le cadre de la Journée nationale de la résilience 2026.</p>
+    <dl class="meta-strip">
+      {{#if mpr.porteur}}<div><dt>Porteur du projet</dt><dd>{{mpr.porteur}}</dd></div>{{/if}}
+      <div><dt>Territoire</dt><dd>Mayotte (976)</dd></div>
+      <div><dt>Type de projet</dt><dd>Plateforme web</dd></div>
+      {{#if mpr.miseEnLigne}}<div><dt>Mise en ligne</dt><dd>{{mpr.miseEnLigne}}</dd></div>{{/if}}
+      {{#if mpr.url}}<div><dt>Site</dt><dd><a href="{{mpr.url}}" target="_blank" rel="noopener noreferrer">{{mpr.url}}</a></dd></div>{{/if}}
+    </dl>
+  </div>
+</section>
+
+<section class="section" style="padding-top:clamp(40px,6vw,72px)">
+  <div class="container">
+    <figure class="case-figure reveal" style="margin:0">
+      <div class="frame"><img src="{{root}}assets/img/mpr-capture-large.webp" width="2000" height="1000" alt="Mon Plan Résilience 976 sur ordinateur portable et sur téléphone : progression du plan familial, kit d'urgence, risques à Mayotte."></div>
+    </figure>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="container">
+    <div class="two-col">
+      <div class="reveal">
+        <span class="eyebrow">Objectifs</span>
+        <h2>Rendre la préparation aux risques accessible à tous</h2>
+        <ul class="bullets"><li>Diffuser la culture du risque auprès des habitants du territoire.</li><li>Permettre à chacun de construire son propre plan de résilience.</li><li>Proposer un outil simple, utilisable depuis un téléphone.</li></ul>
+      </div>
+      <div class="reveal" style="--d:100ms">
+        <span class="eyebrow">Problématiques</span>
+        <h2>Un territoire exposé, des publics variés</h2>
+        <ul class="bullets"><li>Plusieurs risques naturels majeurs à expliquer simplement.</li><li>Des utilisateurs aux usages et aux équipements numériques très différents.</li><li>Des connexions parfois limitées, qui imposent des pages légères.</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="container">
+    <div class="reveal">
+      <span class="eyebrow">Solutions techniques apportées</span>
+      <h2 class="section-title">Une plateforme légère, sûre et accessible</h2>
+    </div>
+    <div class="grid grid-4" data-stagger>
+      <article class="mini reveal"><h3>Conception mobile d'abord</h3><p>Interface pensée pour le téléphone, puis étendue aux grands écrans.</p></article>
+      <article class="mini reveal"><h3>Parcours guidé</h3><p>Des étapes courtes et claires pour aller jusqu'au bout du plan.</p></article>
+      <article class="mini reveal"><h3>Performance et sobriété</h3><p>Pages légères, rapides même avec une connexion faible.</p></article>
+      <article class="mini reveal"><h3>Sécurité et données</h3><p>HTTPS, minimisation des données et conformité RGPD.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tint">
+  <div class="container">
+    <div class="reveal">
+      <span class="eyebrow">Fonctionnalités développées</span>
+      <h2 class="section-title">Ce que la plateforme permet de faire</h2>
+    </div>
+    <div class="grid grid-3" data-stagger>
+      <article class="feat reveal"><h3>Créer son plan personnel ou familial</h3><p>Un plan adapté à sa situation et à son foyer.</p></article>
+      <article class="feat reveal"><h3>Comprendre les risques du territoire</h3><p>Des fiches claires sur chaque risque et les bons réflexes.</p></article>
+      <article class="feat reveal"><h3>Préparer son kit d'urgence</h3><p>Une liste à cocher pour ne rien oublier.</p></article>
+      <article class="feat reveal"><h3>Garder ses contacts utiles</h3><p>Numéros d'urgence et proches à prévenir.</p></article>
+      <article class="feat reveal"><h3>Télécharger ou imprimer son plan</h3><p>Un document disponible même hors connexion.</p></article>
+      <article class="feat reveal"><h3>Naviguer au clavier et au lecteur d'écran</h3><p>Une plateforme pensée pour l'accessibilité.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="reveal">
+      <span class="eyebrow">Démonstration</span>
+      <h2 class="section-title">La plateforme en vidéo</h2>
+    </div>
+    <div class="video reveal">
+      <img src="{{root}}assets/img/mpr-video.webp" width="1920" height="1080" loading="lazy" alt="Vignette de la vidéo de démonstration de Mon Plan Résilience 976">
+      {{#if mpr.video}}<button class="video-play" type="button" data-video-src="{{mpr.video}}" aria-label="Lire la vidéo de démonstration"><span>{{icon:play}}</span></button>{{else}}<span class="tag tag--dark video-soon">Vidéo de démonstration à venir</span>{{/if}}
+    </div>
+  </div>
+</section>
+
+<section class="section section--tint">
+  <div class="container">
+    <div class="reveal">
+      <span class="eyebrow">Perspectives</span>
+      <h2 class="section-title">Et maintenant ?</h2>
+    </div>
+    <div class="perspective reveal" style="margin-top:0">
+      <h3>Perspectives</h3>
+      <p>Enrichissement des contenus, ouverture à de nouveaux partenaires et déploiement auprès des communes.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section section--dark">
+  <div class="container">
+    <div class="award-grid">
+      <div class="reveal">
+        <span class="medal" aria-hidden="true">{{icon:award}}</span>
+        <span class="eyebrow" style="color:var(--amber)">Distinction JNR 2026</span>
+        <h2>Récompensée lors de la Journée nationale de la résilience 2026</h2>
+        <p>La Journée nationale de la résilience est une initiative gouvernementale qui valorise les actions développant la culture du risque. Mon Plan Résilience 976 y a été distinguée.</p>
+        <p style="margin-top:22px"><a class="btn btn-light" href="{{root}}actualites/mon-plan-resilience-976-jnr-2026/">Lire l'actualité {{icon:arrow-right}}</a></p>
+      </div>
+      <div class="award-media reveal" style="--d:100ms"><img src="{{root}}assets/img/jnr-distinction.webp" width="1600" height="1200" loading="lazy" alt="Distinction 2026 — Journée nationale de la résilience : Mon Plan Résilience 976, une plateforme conçue par GT SAS"></div>
+    </div>
+  </div>
+</section>
+
+<div class="container cta-wrap">
+  <div class="cta-band reveal">
+    <div>
+      <h2>Vous portez un projet similaire ?</h2>
+      <p>Collectivité, institution ou association : parlons de vos besoins.</p>
+    </div>
+    <div class="actions"><a class="btn btn-light btn-lg" href="{{root}}contact/?type=devis">Nous contacter</a></div>
+  </div>
+</div>

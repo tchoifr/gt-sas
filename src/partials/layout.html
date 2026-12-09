@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{fullTitle}}</title>
+<meta name="description" content="{{description}}">
+<meta name="robots" content="{{robots}}">
+<meta name="theme-color" content="#0b1b2b">
+{{#if canonical}}<link rel="canonical" href="{{canonical}}">{{/if}}
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="GT SAS">
+<meta property="og:title" content="{{fullTitle}}">
+<meta property="og:description" content="{{description}}">
+<meta property="og:url" content="{{pageUrl}}">
+<meta property="og:image" content="{{ogImage}}">
+<meta name="twitter:card" content="summary_large_image">
+{{#if page.dynamicBase}}<!-- Page 404 : servie à des profondeurs d'URL variables (GitHub Pages). Les ressources sont donc ajoutées par script, une fois la racine du site déterminée. -->
+<script>(function(){var p=location.pathname.split('/'),b=/\.github\.io$/.test(location.hostname)?'/'+p[1]+'/':'/';document.write('<base href="'+b+'"><link rel="icon" type="image/svg+xml" href="assets/favicon.svg"><link rel="stylesheet" href="assets/css/style.css?v={{v.css}}">')})();</script>
+<noscript><link rel="stylesheet" href="assets/css/style.css?v={{v.css}}"></noscript>{{else}}<link rel="icon" type="image/svg+xml" href="{{root}}assets/favicon.svg">
+<link rel="preload" href="{{root}}assets/fonts/space-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{root}}assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{root}}assets/css/style.css?v={{v.css}}">{{/if}}
+<script>document.documentElement.classList.add('js')</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"GT SAS","description":"Conception et développement de sites, de plateformes et d'outils métier sur mesure pour les entreprises, les collectivités et les institutions.","url":"{{site.url}}"}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Aller au contenu</a>
+{{> header}}
+<main id="main">
+{{content}}
+</main>
+{{> footer}}
+{{#if page.dynamicBase}}<script>document.write('<script src="assets/js/main.js?v={{v.js}}" defer><\/script>')</script>{{else}}<script src="{{root}}assets/js/main.js?v={{v.js}}" defer></script>{{/if}}
+</body>
+</html>

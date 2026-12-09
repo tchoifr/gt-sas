@@ -1,0 +1,45 @@
+---
+path: actualites/
+nav: actualites
+title: Actualités
+description: Distinctions, nouveaux projets, partenariats, événements et publications de GT SAS.
+ogimage: jnr-distinction.webp
+---
+<section class="page-hero">
+  <div class="container">
+    <ol class="crumbs" aria-label="Fil d'Ariane"><li><a href="{{root}}">Accueil</a></li><li aria-current="page">Actualités</li></ol>
+    <h1>Actualités</h1>
+    <p class="lede">Distinctions, nouveaux projets, partenariats, événements et publications de GT SAS.</p>
+  </div>
+</section>
+
+<section class="section" style="padding-top:clamp(40px,6vw,72px)">
+  <div class="container">
+    <article class="news-feature reveal">
+      <div class="media"><img src="{{root}}assets/img/jnr-distinction.webp" width="1600" height="1200" alt="Distinction 2026 — Journée nationale de la résilience"></div>
+      <div class="body">
+        <span class="tag tag--amber">À la une · Distinction</span>
+        <h2>Mon Plan Résilience 976 récompensée lors de la Journée nationale de la résilience 2026</h2>
+        <p>La plateforme conçue par GT SAS a été distinguée dans le cadre de cette initiative nationale dédiée à la culture du risque.</p>
+        <a class="link-arrow" href="{{root}}actualites/mon-plan-resilience-976-jnr-2026/">Lire l'article {{icon:arrow-right}}</a>
+      </div>
+    </article>
+
+    <div class="filters" role="group" aria-label="Filtrer les actualités">
+      <button class="filter" type="button" data-filter="all" aria-pressed="true">Toutes</button>
+      <button class="filter" type="button" data-filter="distinction" aria-pressed="false">Distinctions</button>
+      <button class="filter" type="button" data-filter="projet" aria-pressed="false">Nouveaux projets</button>
+      <button class="filter" type="button" data-filter="partenariat" aria-pressed="false">Partenariats</button>
+      <button class="filter" type="button" data-filter="evenement" aria-pressed="false">Événements et publications</button>
+    </div>
+
+    <div class="news-grid" aria-live="polite">
+      <a class="news-card" href="{{root}}actualites/mon-plan-resilience-976-jnr-2026/" data-category="distinction">
+        <img src="{{root}}assets/img/jnr-distinction.webp" width="1600" height="1200" loading="lazy" alt="">
+        <div class="body"><span class="cat">Distinctions</span><h3>Mon Plan Résilience 976 distinguée à la JNR 2026</h3><p>Retour sur le projet récompensé.</p></div>
+      </a>
+    </div>
+    <div class="news-empty" data-news-empty hidden>Aucune actualité dans cette catégorie pour le moment.</div>
+    <p class="news-note">Nos prochaines actualités — nouveaux projets, partenariats, événements — seront publiées ici.</p>
+  </div>
+</section>

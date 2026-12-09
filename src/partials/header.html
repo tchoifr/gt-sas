@@ -1,0 +1,24 @@
+<header class="site-header" data-header>
+  <div class="container header-inner">
+    <a class="brand" href="{{root}}" aria-label="GT SAS, solutions numériques — accueil">
+      <span class="brand-mark" aria-hidden="true">GT</span>
+      <span class="brand-text"><strong>GT SAS</strong><small>Solutions numériques</small></span>
+    </a>
+    <nav class="primary-nav" id="primary-nav" aria-label="Navigation principale">
+      <ul>
+        <li><a class="nav-link{{navon.accueil}}" href="{{root}}"{{navcur.accueil}}>Accueil</a></li>
+        <li><a class="nav-link{{navon.entreprise}}" href="{{root}}entreprise/"{{navcur.entreprise}}>Entreprise</a></li>
+        <li><a class="nav-link{{navon.expertises}}" href="{{root}}expertises/"{{navcur.expertises}}>Expertises</a></li>
+        <li><a class="nav-link{{navon.realisations}}" href="{{root}}realisations/"{{navcur.realisations}}>Réalisations</a></li>
+        <li><a class="nav-link{{navon.engagements}}" href="{{root}}engagements/"{{navcur.engagements}}>Engagements</a></li>
+        <li><a class="nav-link{{navon.actualites}}" href="{{root}}actualites/"{{navcur.actualites}}>Actualités</a></li>
+        <li><a class="nav-link{{navon.contact}}" href="{{root}}contact/"{{navcur.contact}}>Contact</a></li>
+      </ul>
+      <a class="btn btn-primary nav-cta-mobile" href="{{root}}contact/?type=devis">Demander un devis</a>
+    </nav>
+    <a class="btn btn-primary header-cta" href="{{root}}contact/?type=devis">Demander un devis</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Ouvrir le menu" data-nav-toggle>
+      {{icon:menu icon-open}}{{icon:x icon-close}}
+    </button>
+  </div>
+</header>

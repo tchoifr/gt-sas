@@ -1,0 +1,46 @@
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand brand--light" href="{{root}}" aria-label="GT SAS — accueil">
+          <span class="brand-mark" aria-hidden="true">GT</span>
+          <span class="brand-text"><strong>GT SAS</strong></span>
+        </a>
+        <p>Conception et développement de solutions numériques pour les entreprises, les collectivités et les institutions.</p>
+        {{#if c.linkedin}}<a class="social" href="{{c.linkedin}}" target="_blank" rel="noopener noreferrer" aria-label="GT SAS sur LinkedIn (nouvel onglet)"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg></a>{{/if}}
+      </div>
+      <nav class="footer-col" aria-label="Navigation du pied de page">
+        <h2 class="footer-title">Navigation</h2>
+        <ul>
+          <li><a href="{{root}}entreprise/">Entreprise</a></li>
+          <li><a href="{{root}}expertises/">Expertises</a></li>
+          <li><a href="{{root}}realisations/">Réalisations</a></li>
+          <li><a href="{{root}}engagements/">Engagements</a></li>
+          <li><a href="{{root}}actualites/">Actualités</a></li>
+        </ul>
+      </nav>
+      <nav class="footer-col" aria-label="Informations légales">
+        <h2 class="footer-title">Informations</h2>
+        <ul>
+          <li><a href="{{root}}informations-legales/#mentions-legales">Mentions légales</a></li>
+          <li><a href="{{root}}informations-legales/#politique-de-confidentialite">Politique de confidentialité</a></li>
+          <li><a href="{{root}}informations-legales/#gestion-des-cookies">Gestion des cookies</a></li>
+          <li><a href="{{root}}informations-legales/#conditions-d-utilisation">Conditions d'utilisation</a></li>
+        </ul>
+      </nav>
+      <div class="footer-col">
+        <h2 class="footer-title">Contact</h2>
+        <ul class="footer-contact">
+          {{#if c.address}}<li>{{c.address}}</li>{{/if}}
+          <li><a href="tel:{{c.phoneHref}}">{{c.phone}}</a></li>
+          <li><a href="mailto:{{c.email}}">{{c.email}}</a></li>
+        </ul>
+        <a class="btn btn-light btn-sm" href="{{root}}contact/">Nous écrire</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© {{year}} GT SAS. Tous droits réservés.{{#if legal.siret}} SIRET {{legal.siret}}{{/if}}</p>
+      <p>Site accessible, sécurisé (HTTPS) et conforme au RGPD</p>
+    </div>
+  </div>
+</footer>
