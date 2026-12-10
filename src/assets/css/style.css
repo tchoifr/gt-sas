@@ -693,6 +693,11 @@ html[data-theme="dark"] .accent-jj { --mpr: #38bdd8; --mpr-text: #67d3e8; }
 .split + .split { margin-top: clamp(56px, 8vw, 104px); }
 @media (min-width: 981px) { .split--rev > .media-frame { order: 2; } }
 
+/* Illustration GPS (Cap Calanques) : le fond de l'image est uni, le cadre le prolonge */
+.gps-frame { display: grid; place-items: center; border-radius: 24px; overflow: hidden; background: #073f4a; border: 1px solid var(--line); box-shadow: var(--shadow-md); }
+.gps-frame img { display: block; width: 100%; max-width: 460px; height: auto; }
+.gps-figure figcaption { margin-top: 12px; font-size: .88rem; color: var(--muted); text-align: center; }
+
 /* Galerie de captures */
 .shots { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 30px 24px; }
 .shots + .shots { margin-top: clamp(40px, 6vw, 64px); }
