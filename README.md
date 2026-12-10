@@ -27,6 +27,8 @@ Voir [TODO-CONTENU.md](TODO-CONTENU.md). La plupart se règlent dans `site.confi
 
 ## Passer en production
 
-1. Compléter les informations légales dans `site.config.json`.
-2. Passer `"indexable"` à `true` (le site est volontairement en `noindex` tant qu'il n'est pas validé).
-3. Si un domaine personnalisé est branché sur GitHub Pages, l'URL du site est reprise automatiquement au build.
+Le site est publié sur https://natam.fr/ (domaine personnalisé GitHub Pages) et **indexable** (`"indexable": true`, `robots.txt` et `sitemap.xml` générés).
+
+- Pour bloquer temporairement l'indexation : passer `"indexable"` à `false` dans `site.config.json` (balise `noindex` + `robots.txt` en `Disallow`).
+- Si le domaine change : modifier `"siteUrl"` dans `site.config.json` (canonical, sitemap et Open Graph en dépendent).
+- Compléter les informations légales restantes (capital social…) dans `site.config.json` : voir `TODO-CONTENU.md`.

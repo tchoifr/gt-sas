@@ -25,9 +25,9 @@ jobs:
       - id: pages
         uses: actions/configure-pages@v5
       - name: Générer le site
+        # L'URL du site (canonical, sitemap, Open Graph) vient de site.config.json (siteUrl, en https),
+        # pas de base_url : GitHub renvoie http:// tant que « Enforce HTTPS » n'est pas actif.
         run: node build.mjs
-        env:
-          SITE_URL: ${{ steps.pages.outputs.base_url }}
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist

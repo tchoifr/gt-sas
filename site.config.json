@@ -1,8 +1,8 @@
 {
   "name": "GT SAS",
   "tagline": "Solutions numériques",
-  "siteUrl": "https://tchoifr.github.io/gt-sas/",
-  "indexable": false,
+  "siteUrl": "https://natam.fr/",
+  "indexable": true,
   "contact": {
     "email": "natam.business@gmail.com",
     "phone": "+33 7 49 59 13 37",

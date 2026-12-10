@@ -1,6 +1,6 @@
 # Contenus à compléter ou à valider avant la mise en production
 
-Le site est en `noindex` (invisible des moteurs de recherche) tant que `"indexable": true` n'est pas posé dans `site.config.json`.
+Le site est **indexable** depuis le 10 décembre 2026 (`"indexable": true` dans `site.config.json`, `siteUrl` = `https://natam.fr/`). Les éléments ci-dessous apparaissent donc publiquement tant qu'ils ne sont pas complétés.
 
 ## Informations légales (page « Informations légales ») — `site.config.json` › `legal`
 
