@@ -63,7 +63,7 @@
   --header-bg: rgba(255, 255, 255, 0.86);
   --dot: rgba(11, 27, 43, 0.13); --glow: rgba(15, 118, 110, 0.17); --hl: #b9e6df;
   --skel: #c5d1d8; --skel-2: #e1e8ec; --skel-3: #d3dce2; --bar: #9bd5cd;
-  --brand-bg: #0b1b2b; --brand-fg: #ffffff; --tag-dark: #0b1b2b; --badge-bg: #0b1b2b;
+  --tag-dark: #0b1b2b; --badge-bg: #0b1b2b;
   --mpr-text: #c2410c;
   --todo-bg: #fff3c4; --todo-text: #7a5200; --todo-border: #e0b341;
 
@@ -168,14 +168,19 @@ button { font: inherit; color: inherit; }
 .site-header.is-scrolled { border-color: var(--line); box-shadow: 0 8px 24px -18px rgba(11,27,43,.35); }
 .header-inner { display: flex; align-items: center; gap: 20px; height: var(--header-h); }
 .brand { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; color: var(--ink); flex: none; }
-.brand-mark { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 12px; background: var(--brand-bg); color: var(--brand-fg); font-family: var(--font-head); font-weight: 700; font-size: 1.05rem; letter-spacing: -0.02em; }
+.brand-mark { display: grid; place-items: center; flex: none; width: 44px; height: 44px; border-radius: 12px; background: #0b1622; box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .12); }
+.brand-glyph { display: block; width: 60%; aspect-ratio: 188 / 132; background: url("../logo-mark.svg") center / contain no-repeat; }
 .brand-text { display: grid; line-height: 1.15; }
 .brand-text strong { font-family: var(--font-head); font-size: 1.1rem; letter-spacing: -0.01em; }
-.brand-text small { font-size: 0.74rem; color: var(--muted); }
+.brand-text small { margin-top: 2px; font-size: 0.62rem; font-weight: 600; letter-spacing: .15em; text-transform: uppercase; color: var(--accent); }
 .brand--light { color: #fff; }
-.brand--light .brand-mark { background: #fff; color: var(--navy); }
 .primary-nav { margin-inline: auto; }
 .primary-nav ul { display: flex; gap: 2px; }
+.header-cta { white-space: nowrap; flex: none; }
+@media (min-width: 1201px) and (max-width: 1320px) {
+  .header-inner { gap: 12px; }
+  .nav-link { padding-inline: 8px; }
+}
 .nav-link { display: block; padding: 9px 12px; border-radius: 10px; color: var(--ink); text-decoration: none; font-size: 0.94rem; font-weight: 500; transition: background .2s, color .2s; }
 .nav-link:hover { background: var(--hover); color: var(--ink); }
 .nav-link.is-active { background: var(--mint); color: var(--accent-strong); font-weight: 600; }
@@ -544,6 +549,7 @@ button { font: inherit; color: inherit; }
   body { font-size: 1rem; }
   .container { padding-inline: 18px; }
   .brand-text small { display: none; }
+  .site-header .brand-text { display: none; } /* mobile : logo réduit (tuile seule) ; le nom reste lu par aria-label */
   .grid-2, .grid-3, .grid-4, .news-grid, .also, .form-grid, .def-grid, .steps { grid-template-columns: 1fr; }
   .hero h1 { font-size: clamp(2.3rem, 10vw, 3rem); }
   .actions .btn { width: 100%; }
@@ -655,7 +661,7 @@ html[data-theme="dark"] {
   --header-bg: rgba(9, 20, 31, 0.82);
   --dot: rgba(255, 255, 255, 0.09); --glow: rgba(45, 212, 191, 0.14); --hl: rgba(45, 212, 191, 0.3);
   --skel: #2f4d6a; --skel-2: #213f5b; --skel-3: #3a5a7a; --bar: #1d5c57;
-  --brand-bg: #e9f0f6; --brand-fg: #09141f; --tag-dark: #1c3552; --badge-bg: #12304a;
+  --tag-dark: #1c3552; --badge-bg: #12304a;
   --mpr-text: #fb923c;
   --todo-bg: rgba(251, 191, 36, 0.12); --todo-text: #fde68a; --todo-border: rgba(251, 191, 36, 0.45);
   --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.45);

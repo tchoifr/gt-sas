@@ -114,7 +114,8 @@ for (const file of fs.readdirSync(pagesDir).filter((f) => f.endsWith('.html')).s
   };
 
   const content = render(body, ctx);
-  const title = meta.home ? meta.title : `${meta.title} — ${cfg.name}`;
+  // Titre d'onglet : « Page — GT SAS », sauf accueil (titre complet) et page dont le titre est déjà le nom du site.
+  const title = meta.home || meta.title === cfg.name ? meta.title : `${meta.title} — ${cfg.name}`;
   const canonical = isFile ? '' : cfg.siteUrl + outPath;
   const html = render(layout, {
     ...ctx,
@@ -123,7 +124,7 @@ for (const file of fs.readdirSync(pagesDir).filter((f) => f.endsWith('.html')).s
     description: esc(meta.description || ''),
     robots: cfg.indexable && !meta.noindex ? 'index,follow' : 'noindex,nofollow',
     canonical,
-    ogImage: cfg.siteUrl + 'assets/img/' + (meta.ogimage || 'gt-atelier.webp'),
+    ogImage: cfg.siteUrl + 'assets/img/' + (meta.ogimage || 'og-default.png'),
     pageUrl: cfg.siteUrl + outPath,
   }).replace('@@CONTENT@@', () => content);
 
