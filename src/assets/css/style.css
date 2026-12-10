@@ -682,3 +682,34 @@ html[data-theme="dark"] .case-figure img,
 html[data-theme="dark"] .news-card img,
 html[data-theme="dark"] .article .cover img { filter: brightness(0.9); }
 html[data-theme="dark"] .ref-card:hover .ref-mark { background: var(--teal); color: #fff; }
+
+/* =========================================================
+   Études de cas Livradois Automobiles et JJ Location Bateaux
+   ========================================================= */
+.accent-jj { --mpr: #0a6f8f; --mpr-text: #0a6f8f; }
+html[data-theme="dark"] .accent-jj { --mpr: #38bdd8; --mpr-text: #67d3e8; }
+
+/* Réalisations : blocs alternés */
+.split + .split { margin-top: clamp(56px, 8vw, 104px); }
+@media (min-width: 981px) { .split--rev > .media-frame { order: 2; } }
+
+/* Galerie de captures */
+.shots { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 30px 24px; }
+.shots + .shots { margin-top: clamp(40px, 6vw, 64px); }
+.shot { margin: 0; min-width: 0; }
+.shot a { display: block; border-radius: 16px; overflow: hidden; border: 1px solid var(--line); background: var(--bg); box-shadow: var(--shadow-md); transition: transform .3s var(--ease), box-shadow .3s; }
+.shot a:hover { transform: translateY(-3px); box-shadow: var(--shadow-lg); }
+.shot img { display: block; width: 100%; height: auto; }
+.shot figcaption { margin-top: 12px; font-size: .9rem; color: var(--muted); line-height: 1.5; }
+.shot figcaption strong { display: block; color: var(--ink); font-size: .98rem; margin-bottom: 2px; }
+.shots--phones { grid-template-columns: repeat(3, minmax(0, 250px)); justify-content: center; gap: 30px; }
+.shots--phones.shots--two { grid-template-columns: repeat(2, minmax(0, 250px)); }
+.shots--phones .shot a { border-radius: 28px; }
+.shots-note { margin-top: 28px; font-size: .88rem; color: var(--muted); text-align: center; }
+html[data-theme="dark"] .shot img { filter: brightness(0.92); }
+@media (max-width: 680px) {
+  .shots { grid-template-columns: 1fr; gap: 26px; }
+  .shots--phones, .shots--phones.shots--two { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+  .shots--phones .shot:last-child:nth-child(odd) { grid-column: 1 / -1; justify-self: center; width: calc(50% - 8px); }
+  .shots--phones .shot a { border-radius: 20px; }
+}

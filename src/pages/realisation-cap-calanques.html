@@ -1,0 +1,158 @@
+---
+path: realisations/cap-calanques/
+nav: realisations
+title: Cap Calanques — Étude de cas
+description: Étude de cas : Cap Calanques, l'application qui numérise la carte du Parc national des Calanques, à Marseille, pour protéger les fonds marins et guider les plaisanciers. Premier déploiement chez JJ Location Bateaux, avec son tableau de bord.
+ogimage: cap-calanques-vignette.webp
+---
+<section class="page-hero case-hero accent-jj">
+  <div class="container">
+    <ol class="crumbs" aria-label="Fil d'Ariane"><li><a href="{{root}}">Accueil</a></li><li><a href="{{root}}realisations/">Réalisations</a></li><li aria-current="page">Cap Calanques</li></ol>
+    <div class="tags"><span class="tag tag--ghost">Étude de cas</span><span class="tag tag--dark">{{icon:map-pin}}Application de navigation · Marseille</span></div>
+    <h1>Cap Calanques</h1>
+    <p class="lede">Une application qui numérise la carte du Parc national des Calanques, à Marseille, pour protéger les fonds marins : le plaisancier sait où il se trouve, où il peut mouiller et combien de temps il lui faut pour rentrer au port.</p>
+    <dl class="meta-strip">
+      <div><dt>Projet</dt><dd>Cap Calanques</dd></div>
+      <div><dt>Territoire</dt><dd>Calanques de Marseille, Parc national des Calanques</dd></div>
+      <div><dt>Premier déploiement</dt><dd>JJ Location Bateaux, sous le nom « JJ en mer »</dd></div>
+      <div><dt>Type de projet</dt><dd>Application web de navigation et tableau de bord</dd></div>
+      <div><dt>Application</dt><dd><a href="https://jj-location-bateau.netlify.app/navigation.html" target="_blank" rel="noopener noreferrer">Ouvrir la carte en mer</a></dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="section" style="padding-top:clamp(40px,6vw,72px)">
+  <div class="container">
+    <figure class="case-figure reveal" style="margin:0">
+      <div class="frame"><img src="{{root}}assets/img/cap-calanques-hero.webp" width="2000" height="1000" alt="Cap Calanques : trois écrans de l'application avec la carte du littoral, l'itinéraire de retour, le temps restant avant la fin de la location et le message d'ancrage, devant le tableau de bord « En mer » de l'équipe."></div>
+      <figcaption>L'application côté client, et le tableau de bord de l'équipe (données de démonstration).</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="container">
+    <div class="two-col">
+      <div class="reveal">
+        <span class="eyebrow">Objectifs</span>
+        <h2>Protéger les fonds marins en aidant chacun à bien naviguer</h2>
+        <ul class="bullets"><li>Numériser la carte du Parc national des Calanques pour qu'elle soit lisible sur un téléphone, en mer.</li><li>Aider à ne pas mouiller dans les zones interdites ni sur les herbiers de posidonie.</li><li>Donner confiance au plaisancier : où il est, quelles règles s'appliquent ici, combien de temps pour rentrer.</li></ul>
+      </div>
+      <div class="reveal" style="--d:100ms">
+        <span class="eyebrow">Enjeux</span>
+        <h2>Un milieu fragile, des plaisanciers de passage</h2>
+        <ul class="bullets"><li>Des fonds marins fragiles, comme les herbiers de posidonie, que l'ancre peut abîmer.</li><li>Des zones où le mouillage est interdit ou réglementé, difficiles à repérer depuis un bateau.</li><li>Des plaisanciers de passage, parfois sans permis, qui ont besoin d'informations simples plutôt que de cartes marines techniques.</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="container">
+    <div class="reveal">
+      <span class="eyebrow">Solutions techniques apportées</span>
+      <h2 class="section-title">La carte du Parc, pensée pour l'usage en mer</h2>
+    </div>
+    <div class="grid grid-4" data-stagger>
+      <article class="mini reveal"><h3>La carte du Parc, numérisée</h3><p>Zones interdites, mouillages et bande des 300 m reproduits sur une carte du littoral, avec une légende claire.</p></article>
+      <article class="mini reveal"><h3>Un mouillage plus respectueux</h3><p>« Puis-je jeter l'ancre ici ? » répond à l'endroit exact : zone interdite, herbier de posidonie ou fond de sable.</p></article>
+      <article class="mini reveal"><h3>Un retour calculé sur l'eau</h3><p>Distance et temps de retour contournent la côte et les îles, au lieu d'une ligne droite sans rapport avec la navigation.</p></article>
+      <article class="mini reveal"><h3>Sans balise, données limitées</h3><p>Le téléphone du client sert de source de position. Chaque position affiche son âge, jamais présentée comme du direct si elle est ancienne.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tint accent-jj">
+  <div class="container">
+    <div class="reveal">
+      <span class="eyebrow">L'application</span>
+      <h2 class="section-title">Ce que le plaisancier a sous la main</h2>
+    </div>
+    <div class="grid grid-3" data-stagger>
+      <article class="feat reveal"><h3>La carte du Parc et sa légende</h3><p>Le client voit où il se trouve sur la carte du littoral, avec les zones à respecter expliquées en clair.</p></article>
+      <article class="feat reveal"><h3>« Puis-je jeter l'ancre ici ? »</h3><p>Une réponse à l'endroit exact : zone interdite ou non, fond de sable ou herbier, avec un rappel de prudence sur la profondeur et la chaîne.</p></article>
+      <article class="feat reveal"><h3>Le temps restant et le retour au port</h3><p>Fin de location, distance du port par la mer et temps de retour estimé, toujours visibles sous la carte.</p></article>
+      <article class="feat reveal"><h3>Un cap sur le port en un geste</h3><p>Le trajet de retour s'affiche sur la carte et « Me centrer » ramène la vue sur la position du bateau.</p></article>
+      <article class="feat reveal"><h3>Des alertes de zone et de vitesse</h3><p>L'application rappelle la limite de vitesse près de la côte et signale l'approche d'une zone à éviter.</p></article>
+      <article class="feat reveal"><h3>Joindre le loueur ou les secours</h3><p>« Appeler JJ » et « Urgence en mer 196 » sont à un geste, sur l'écran principal.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="section accent-jj">
+  <div class="container">
+    <div class="reveal">
+      <span class="eyebrow">Premier déploiement · JJ Location Bateaux</span>
+      <h2 class="section-title">Un tableau de bord pour l'équipe du loueur</h2>
+      <p class="lede" style="margin:-14px 0 36px;max-width:60ch">Cap Calanques équipe JJ Location Bateaux, loueur au port de la Madrague de Montredon, à Marseille. L'application côté client est complétée d'un tableau de bord qui réunit planning, flotte et sorties en mer.</p>
+    </div>
+    <div class="grid grid-3" data-stagger>
+      <article class="feat reveal"><h3>Les bateaux du jour sur la carte</h3><p>L'onglet « En mer » affiche les bateaux qui partagent leur position, leur trajet, leur temps de retour et ceux qui doivent rentrer ou sont en retard.</p></article>
+      <article class="feat reveal"><h3>Un planning sans double réservation</h3><p>Chaque bateau, chaque créneau (journée, demi-journée, soirée). Un bateau ne peut pas être réservé deux fois sur le même créneau, et les fermetures (maintenance, météo) bloquent les dates.</p></article>
+      <article class="feat reveal"><h3>La flotte et les tarifs</h3><p>Une fiche par navire (capacité, permis, équipements, caution, tarifs par période) qui alimente le site, le planning et la carte. Masquer un bateau le rend non réservable.</p></article>
+      <article class="feat reveal"><h3>Une fiche pour valider, partir et rentrer</h3><p>Permis et pièce d'identité déposés par le client, caution, paiement, carburant au retour : tout se contrôle dans la même fiche avant de valider le départ.</p></article>
+      <article class="feat reveal"><h3>Chiffre d'affaires et carburant</h3><p>CA, encaissements, carburant et net estimé par période, détail par bateau et export CSV.</p></article>
+      <article class="feat reveal"><h3>Zones, port et rôles</h3><p>Le loueur ajoute ses propres zones de prudence sur la carte et déplace le port. Administrateur, employé et client ont chacun les droits utiles.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tint">
+  <div class="container">
+    <div class="reveal">
+      <span class="eyebrow">Le projet en images</span>
+      <h2 class="section-title">L'application, le tableau de bord et le site</h2>
+    </div>
+    <div class="shots shots--phones" data-stagger>
+      <figure class="shot reveal"><a href="{{root}}assets/img/jj-nav-route.webp" target="_blank" rel="noopener" aria-label="Ouvrir la capture de l'écran de navigation en grand"><img src="{{root}}assets/img/jj-nav-route.webp" width="640" height="1385" loading="lazy" alt="Application Cap Calanques : carte avec l'itinéraire de retour, fin de location dans 1 h 34, port à 8 km, retour estimé 14 minutes"></a><figcaption><strong>Le retour au port</strong>Itinéraire, temps restant et retour estimé.</figcaption></figure>
+      <figure class="shot reveal"><a href="{{root}}assets/img/jj-nav-live.webp" target="_blank" rel="noopener" aria-label="Ouvrir la capture de la carte en position en grand"><img src="{{root}}assets/img/jj-nav-live.webp" width="640" height="1385" loading="lazy" alt="Application Cap Calanques : carte du littoral centrée sur la position du bateau avec les boutons Me centrer, Cap sur le port, Appeler JJ et Urgence en mer 196"></a><figcaption><strong>La position sur la carte</strong>La carte suit le bateau ; l'aide est à un geste.</figcaption></figure>
+      <figure class="shot reveal"><a href="{{root}}assets/img/jj-nav-anchor.webp" target="_blank" rel="noopener" aria-label="Ouvrir la capture du message d'ancrage en grand"><img src="{{root}}assets/img/jj-nav-anchor.webp" width="640" height="1385" loading="lazy" alt="Application Cap Calanques : message « Fond de sable, hors zone interdite. Vérifiez la profondeur et laissez assez de chaîne »"></a><figcaption><strong>« Puis-je jeter l'ancre ici ? »</strong>Une réponse claire à l'endroit exact.</figcaption></figure>
+    </div>
+    <div class="shots" data-stagger>
+      <figure class="shot reveal"><a href="{{root}}assets/img/jj-zones.webp" target="_blank" rel="noopener" aria-label="Ouvrir la capture de la carte et du port en grand"><img src="{{root}}assets/img/jj-zones.webp" width="1600" height="1000" loading="lazy" alt="Écran carte et port du tableau de bord : carte du littoral avec les zones et la position du port"></a><figcaption><strong>Carte et port</strong>Le loueur ajoute ses propres zones et règle le port.</figcaption></figure>
+      <figure class="shot reveal"><a href="{{root}}assets/img/jj-planning.webp" target="_blank" rel="noopener" aria-label="Ouvrir la capture du planning en grand"><img src="{{root}}assets/img/jj-planning.webp" width="1600" height="1000" loading="lazy" alt="Planning du tableau de bord : indicateurs de la saison et disponibilités de chaque bateau par créneau"></a><figcaption><strong>Le planning</strong>Chaque bateau, chaque créneau, en un coup d'œil.</figcaption></figure>
+      <figure class="shot reveal"><a href="{{root}}assets/img/jj-flotte.webp" target="_blank" rel="noopener" aria-label="Ouvrir la capture de la flotte en grand"><img src="{{root}}assets/img/jj-flotte.webp" width="1600" height="1000" loading="lazy" alt="Écran navires et tarifs du tableau de bord : fiche de chaque bateau de la flotte"></a><figcaption><strong>La flotte et les tarifs</strong>Une fiche par navire, source unique pour le site et le planning.</figcaption></figure>
+      <figure class="shot reveal"><a href="{{root}}assets/img/jj-fiche.webp" target="_blank" rel="noopener" aria-label="Ouvrir la capture de la fiche de réservation en grand"><img src="{{root}}assets/img/jj-fiche.webp" width="1600" height="1000" loading="lazy" alt="Fiche d'une réservation à valider : client, documents, caution et paiement"></a><figcaption><strong>La validation d'une location</strong>Documents, caution et paiement dans une seule fiche.</figcaption></figure>
+      <figure class="shot reveal"><a href="{{root}}assets/img/jj-finances.webp" target="_blank" rel="noopener" aria-label="Ouvrir la capture des finances en grand"><img src="{{root}}assets/img/jj-finances.webp" width="1600" height="1000" loading="lazy" alt="Écran chiffre d'affaires et carburant : indicateurs et détail par bateau"></a><figcaption><strong>Chiffre d'affaires et carburant</strong>Indicateurs de gestion et détail par bateau.</figcaption></figure>
+      <figure class="shot reveal"><a href="{{root}}assets/img/jj-site-flotte.webp" target="_blank" rel="noopener" aria-label="Ouvrir la capture de la flotte du site en grand"><img src="{{root}}assets/img/jj-site-flotte.webp" width="1600" height="1000" loading="lazy" alt="Page « Toute la flotte, côte à côte » du site de JJ Location Bateaux : tableau comparatif des bateaux"></a><figcaption><strong>Le site de réservation</strong>La flotte comparée côte à côte, avec les tarifs.</figcaption></figure>
+    </div>
+    <p class="shots-note">Captures du tableau de bord réalisées avec des données de démonstration. Touchez une image pour l'agrandir.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="reveal">
+      <span class="eyebrow">À savoir</span>
+      <h2 class="section-title">Une aide à la navigation, pas un pilote</h2>
+    </div>
+    <div class="perspective reveal" style="margin-top:0">
+      <h3>Une aide, pas un substitut</h3>
+      <p>L'application guide le plaisancier avec la carte du Parc et des alertes, mais elle ne remplace ni sa vigilance, ni les consignes du loueur, ni la réglementation maritime.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tint">
+  <div class="container">
+    <div class="reveal">
+      <span class="eyebrow">Perspectives</span>
+      <h2 class="section-title">Et maintenant ?</h2>
+    </div>
+    <div class="perspective reveal" style="margin-top:0">
+      <h3>Évolutions prévues</h3>
+      <p>Un bouton « Me localiser » avec itinéraire vers le port avant le départ, un état des lieux avec photos et signature, et la possibilité de suivre un bateau avec un traceur GPS plutôt qu'un téléphone.</p>
+      <p style="margin-top:20px" class="actions"><a class="btn btn-secondary" href="https://jj-location-bateau.netlify.app/navigation.html" target="_blank" rel="noopener noreferrer">Ouvrir la carte en mer {{icon:arrow-up-right}}</a><a class="btn btn-secondary" href="https://jj-location-bateau.netlify.app/" target="_blank" rel="noopener noreferrer">Voir le site de JJ Location {{icon:arrow-up-right}}</a></p>
+    </div>
+  </div>
+</section>
+
+<div class="container cta-wrap">
+  <div class="cta-band reveal">
+    <div>
+      <h2>Une application de terrain à imaginer ?</h2>
+      <p>Carte, géolocalisation, réservation, tableau de bord : parlons de votre activité.</p>
+    </div>
+    <div class="actions"><a class="btn btn-light btn-lg" href="{{root}}contact/?type=devis">Nous contacter</a></div>
+  </div>
+</div>
